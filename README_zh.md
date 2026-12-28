@@ -6,7 +6,7 @@
 
 一个移动应用里集中展示 10 个 Unity 6 示例：uGUI 控件、3D 与 2D 物理、粒子系统、Standard 着色器材质与灯光、程序化网格、动画曲线、拖尾与线条、多点触控与运动传感器，以及一个合成器。<br/>
 全部是在运行时创建对象的 C# 代码，场景是空的，每个示例就是一个易读的类。<br/>
-导出为 iOS 工程后，在 Windows、Linux、macOS 上用 [KXBuild](https://github.com/kxbuild/kxbuild) 即可编译并安装到 iPhone 上运行。
+导出为 iOS 工程后，在 Windows、Linux、macOS 上用 [KXBuild](https://github.com/ikxapp/kxbuild) 即可编译并安装到 iPhone 上运行。
 
 <img src="docs/screenshots/home.png" width="280" alt="Unity Gallery 运行在 iPhone 上" />
 
@@ -31,10 +31,10 @@
 
 ## 在 iPhone 上运行
 
-准备：已安装带 iOS Build Support 的 Unity 6（6000.6）、KXBuild（[安装说明](https://github.com/kxbuild/kxbuild/blob/main/README_zh.md)），并配置好[签名](https://github.com/kxbuild/kxbuild/blob/main/README_zh.md)。
+准备：已安装带 iOS Build Support 的 Unity 6（6000.6）、KXBuild（[安装说明](https://github.com/ikxapp/kxbuild/blob/main/README_zh.md)），并配置好[签名](https://github.com/ikxapp/kxbuild/blob/main/README_zh.md)。
 
 ```shell
-git clone https://github.com/kxbuild/unity-gallery.git
+git clone https://github.com/ikxapp/unity-gallery.git
 cd unity-gallery
 
 # 把 iOS 工程导出到 export/ios（也可以在编辑器里用 Gallery > Export iOS Project 菜单）
@@ -68,14 +68,14 @@ Assets/Scenes/Main.unity            空场景
 
 ## 相关仓库
 
-- [**KXBuild**](https://github.com/kxbuild/kxbuild)：在 Windows、Linux、macOS 上编译、运行、发布 iOS App 的命令行工具和 VS Code 插件
-- [SwiftUI Gallery](https://github.com/kxbuild/swift-gallery)：15 个 SwiftUI 示例：控件、列表、动画、手势、Swift Charts、MapKit、SwiftData
-- [UIKit Gallery（Objective-C）](https://github.com/kxbuild/objc-gallery)：14 个 Objective-C 编写的 UIKit 示例，所有视图都在代码里创建
-- [Flutter Gallery](https://github.com/kxbuild/flutter-gallery)：Material 与 Cupertino 组件，外加四个完整示例应用
-- [React Native Gallery](https://github.com/kxbuild/react-native-gallery)：16 个 React Native 内置组件与 API 示例
-- [Expo Gallery](https://github.com/kxbuild/expo-gallery)：22 个 Expo SDK 模块：相机、传感器、定位、SQLite 等
-- [Godot Gallery](https://github.com/kxbuild/godot-gallery)：10 个 Godot 4 示例，导出为 iOS 工程
-- [KXBuild 应用模板](https://github.com/kxbuild/kxbuild-app-templates)：`kxbuild project create` 和 `add-target` 使用的项目与 target 模板，欢迎贡献
+- [**KXBuild**](https://github.com/ikxapp/kxbuild)：在 Windows、Linux、macOS 上编译、运行、发布 iOS App 的命令行工具和 VS Code 插件
+- [SwiftUI Gallery](https://github.com/ikxapp/swift-gallery)：15 个 SwiftUI 示例：控件、列表、动画、手势、Swift Charts、MapKit、SwiftData
+- [UIKit Gallery（Objective-C）](https://github.com/ikxapp/objc-gallery)：14 个 Objective-C 编写的 UIKit 示例，所有视图都在代码里创建
+- [Flutter Gallery](https://github.com/ikxapp/flutter-gallery)：Material 与 Cupertino 组件，外加四个完整示例应用
+- [React Native Gallery](https://github.com/ikxapp/react-native-gallery)：16 个 React Native 内置组件与 API 示例
+- [Expo Gallery](https://github.com/ikxapp/expo-gallery)：22 个 Expo SDK 模块：相机、传感器、定位、SQLite 等
+- [Godot Gallery](https://github.com/ikxapp/godot-gallery)：10 个 Godot 4 示例，导出为 iOS 工程
+- [KXBuild 应用模板](https://github.com/ikxapp/kxbuild-app-templates)：`kxbuild project create` 和 `add-target` 使用的项目与 target 模板，欢迎贡献
 
 ## 许可证
 
