@@ -57,9 +57,9 @@ namespace KXGallery.Editor
 
         static void ConfigurePlayer()
         {
-            PlayerSettings.companyName = "kxbuild";
+            PlayerSettings.companyName = "kxapp";
             PlayerSettings.productName = "Unity Gallery";
-            PlayerSettings.SetApplicationIdentifier(NamedBuildTarget.iOS, "com.kxbuild.unitygallery");
+            PlayerSettings.SetApplicationIdentifier(NamedBuildTarget.iOS, "com.kxapp.unitygallery");
             PlayerSettings.bundleVersion = "1.0";
             PlayerSettings.iOS.buildNumber = "1";
             PlayerSettings.iOS.targetOSVersionString = "15.0";

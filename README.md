@@ -6,7 +6,7 @@
 
 10 Unity 6 demos in one mobile app: uGUI controls, 3D and 2D physics, particle systems, Standard-shader materials and lights, a procedural mesh, animation curves, trails and lines, multi-touch and motion sensors, and a synthesizer.<br/>
 Everything is C# that builds its objects at runtime, so the scene is empty and each demo is one readable class.<br/>
-Exports to an iOS project that builds and runs on iPhone from Windows, Linux or macOS with [KXBuild](https://github.com/ikxapp/kxbuild).
+Exports to an iOS project that builds and runs on iPhone from Windows, Linux or macOS with [KXApp](https://github.com/ikxapp/kxapp).
 
 <img src="docs/screenshots/home.png" width="280" alt="Unity Gallery on iPhone" />
 
@@ -31,7 +31,7 @@ Exports to an iOS project that builds and runs on iPhone from Windows, Linux or 
 
 ## Run it on an iPhone
 
-You need Unity 6 (6000.6) with iOS Build Support, KXBuild ([install guide](https://github.com/ikxapp/kxbuild#-install)) and [signing](https://github.com/ikxapp/kxbuild#-signing) set up.
+You need Unity 6 (6000.6) with iOS Build Support, KXApp ([install guide](https://github.com/ikxapp/kxapp#-install)) and [signing](https://github.com/ikxapp/kxapp#-signing) set up.
 
 ```shell
 git clone https://github.com/ikxapp/unity-gallery.git
@@ -42,11 +42,11 @@ Unity -batchmode -quit -projectPath . -executeMethod KXGallery.Editor.BuildiOS.E
 
 # Build, install on the USB-connected iPhone and launch it
 cd export/ios
-kxbuild doctor ./Unity-iPhone.xcodeproj
-kxbuild run ./Unity-iPhone.xcodeproj -t Unity-iPhone -c Release
+kxapp doctor ./Unity-iPhone.xcodeproj
+kxapp run ./Unity-iPhone.xcodeproj -t Unity-iPhone -c Release
 ```
 
-`Unity` stands for the editor executable (`Unity.exe` on Windows). The export sets the bundle identifier to `com.kxbuild.unitygallery`; to use your own, change it in `Assets/Editor/BuildiOS.cs` and export again. On Windows, keep the project in a short path such as `D:\unity-gallery`, because Unity exports nest deeply.
+`Unity` stands for the editor executable (`Unity.exe` on Windows). The export sets the bundle identifier to `com.kxapp.unitygallery`; to use your own, change it in `Assets/Editor/BuildiOS.cs` and export again. On Windows, keep the project in a short path such as `D:\unity-gallery`, because Unity exports nest deeply.
 
 To open one demo right away, pass its id as a launch argument, for example `--args "-demo particles"`. The ids are in [Gallery.cs](Assets/Scripts/Gallery.cs).
 
@@ -68,14 +68,14 @@ To add a demo, write a class that derives from `Demo`, build its objects in `Bui
 
 ## Related repositories
 
-- [**KXBuild**](https://github.com/ikxapp/kxbuild): build, run and publish iOS apps from Windows, Linux or macOS, on the command line or in VS Code
+- [**KXApp**](https://github.com/ikxapp/kxapp): build, run and publish iOS apps from Windows, Linux or macOS, on the command line or in VS Code
 - [SwiftUI Gallery](https://github.com/ikxapp/swift-gallery): 15 SwiftUI demos: controls, lists, animation, gestures, Swift Charts, MapKit, SwiftData
 - [UIKit Gallery (Objective-C)](https://github.com/ikxapp/objc-gallery): 14 UIKit demos in Objective-C, every view built in code
 - [Flutter Gallery](https://github.com/ikxapp/flutter-gallery): Material and Cupertino widgets plus four complete sample apps
 - [React Native Gallery](https://github.com/ikxapp/react-native-gallery): 16 demos of React Native's built-in components and APIs
 - [Expo Gallery](https://github.com/ikxapp/expo-gallery): 22 Expo SDK modules: camera, sensors, location, SQLite and more
 - [Godot Gallery](https://github.com/ikxapp/godot-gallery): 10 Godot 4 demos exported to iOS
-- [KXBuild App Templates](https://github.com/ikxapp/kxbuild-app-templates): Project and target templates for `kxbuild project create` and `add-target`
+- [KXApp App Templates](https://github.com/ikxapp/kxapp-app-templates): Project and target templates for `kxapp project create` and `add-target`
 
 ## License
 
